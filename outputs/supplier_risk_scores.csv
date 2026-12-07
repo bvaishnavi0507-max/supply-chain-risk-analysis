@@ -1,0 +1,13 @@
+supplier,region,category,orders,delay_rate,avg_delay_days,delay_std,defect_rate,total_units,total_value,risk_score,risk_level
+Kilimanjaro Agro,Africa,Food & Beverage,358,0.517,3.874,4.781,0.04,363374,12507129.63,96.456,High
+Cobalt Electronics,Asia,Electronics,330,0.476,3.658,4.825,0.046,354122,11401715.24,93.954,High
+Jaguar Foods,South America,Food & Beverage,328,0.497,3.683,4.587,0.038,336450,11671329.62,90.592,High
+BlueSky Plastics,Asia,Raw Materials,341,0.399,3.076,4.608,0.03,344554,12029851.12,70.995,High
+Gulf Chemicals,Middle East,Raw Materials,319,0.31,2.292,4.03,0.025,334708,11429880.0,48.569,Medium
+Lotus Packaging,Asia,Packaging,322,0.307,2.292,4.03,0.016,333982,11075491.55,43.574,Medium
+Ironclad Parts,North America,Electronics,360,0.253,2.05,4.095,0.022,379351,12595758.86,39.329,Medium
+EuroTex Fabrics,Europe,Raw Materials,320,0.225,1.819,3.908,0.018,352109,11075962.67,30.906,Low
+Horizon Logistics,North America,Logistics,366,0.219,1.56,3.471,0.008,381409,13270005.04,19.712,Low
+Apex Metals,Asia,Raw Materials,337,0.211,1.433,3.275,0.012,335084,11606993.61,18.529,Low
+Fjord Components,Europe,Electronics,307,0.127,0.935,2.98,0.014,322272,10893364.16,4.489,Low
+Delta Packaging,Europe,Packaging,312,0.128,0.926,2.806,0.01,323023,10738626.74,1.158,Low
